@@ -1,0 +1,64 @@
+@font-face {
+  font-family: Scoreboard;
+  src: url(scoreboard-font.ttf);
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 0 auto;
+  background: #1b244a;
+  height: 400px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 30px;
+  color: #eeeeee;
+  font-family: sans-serif;
+}
+
+.board {
+  background: #080001;
+  color: #f94f6d;
+  padding: 30px 65px;
+  font-size: 60px;
+  border-radius: 10px;
+  font-family: Scoreboard;
+}
+
+#home-sect,
+#guest-sect {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 250px;
+  width: 300px;
+}
+
+.home-btn,
+.guest-btn {
+  background: none;
+  padding: 15px;
+  border: 1px solid #9aabd8;
+  border-radius: 10px;
+  color: #9aabd8;
+  font-family: Scoreboard;
+  font-size: 20px;
+}
+
+.home-btn:hover {
+  background-color: #10b981;
+  color: #111827;
+}
+
+.guest-btn:hover {
+  background-color: #10b981;
+  color: #111827;
+}
